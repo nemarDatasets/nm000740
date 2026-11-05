@@ -1,0 +1,44 @@
+{
+ "id": "osf_s7pt6",
+ "cid": "osf:s7pt6",
+ "validator": {
+  "rc": 0,
+  "errors": 0,
+  "warnings": 1298,
+  "codes": {
+   "warning:SIDECAR_KEY_RECOMMENDED": 1045,
+   "warning:JSON_KEY_RECOMMENDED": 253
+  },
+  "schema": "1.2.7",
+  "validator": null
+ },
+ "roundtrip": {
+  "n": 55,
+  "ok": 55,
+  "data_exact": 55,
+  "n_times_ok": 55,
+  "time_equal": 55,
+  "mne_ok": 55
+ },
+ "events": {
+  "expected": 3300,
+  "tsv": 3300,
+  "src_stim_rows": 3300,
+  "duplicate_rows": 0,
+  "placeholder_rows": 0,
+  "from_source_events_tsv": 0
+ },
+ "warnings": [],
+ "privacy": {
+  "n_files": 282,
+  "findings": 0,
+  "kinds": {},
+  "tokens_checked": 0
+ },
+ "files": 282,
+ "bytes": 327514454,
+ "subjects": 28,
+ "hours": 7.39,
+ "verdict": "GATE_OK",
+ "reasons": []
+}

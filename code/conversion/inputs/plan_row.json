@@ -1,0 +1,18 @@
+{
+ "id": "osf_s7pt6",
+ "cid": "osf:s7pt6",
+ "decision": "convert",
+ "reason": "",
+ "family": "snirf",
+ "fam_order": "1",
+ "hours": "7.52",
+ "participants": "28",
+ "format": "nirs; nirx; snirf",
+ "device": "NIRx",
+ "licence": "CC-BY-4.0",
+ "size_gb": "1.52",
+ "n_files": "808",
+ "bids_compliant": "no",
+ "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/s7pt6",
+ "title": "Metaphor Task Data from Younger Adults"
+}

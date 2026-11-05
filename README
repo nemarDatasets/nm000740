@@ -1,4 +1,4 @@
-# Metaphor Task Data from Younger Adults (fNIRS)
+# fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
@@ -57,3 +57,10 @@ This component contains the behavioral data (output in .csv files) and raw fNIRS
 - run-1/run-2 follow the source folders Run1/Run2; by NIRx file numbering the Run2 recording was acquired before Run1 for 15 of 28 subjects (counterbalanced run order)..
 - Detectors D16-D23 are short-separation detectors (under 15 mm); channels.tsv does not mark them..
 
+## Source data, code and quality checks (version 1.0.1)
+
+- sourcedata/osf_s7pt6/: the original release files exactly as downloaded (see sourcedata/README for origin, retrieval date, checksums, licence and the files left out by the privacy screen).
+- code/: the conversion code and inputs used for this copy, run.sh to reproduce it from sourcedata/, review and gate reports.
+- code/processing/: one-command fNIRS processing (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`), see code/processing/README.
+- code/qc/: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
+- sourcedata/paper/10.1016_j.neuropsychologia.2026.109567.pdf: open-access PDF of the paper (CC-BY).
