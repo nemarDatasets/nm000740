@@ -1,0 +1,66 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Anna Schwartz": {},
+    "Erin Meier": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.1016/j.neuropsychologia.2026.109567",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm000740",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm000740",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Metaphor Task Data from Younger Adults (fNIRS)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "nirs"
+  ],
+  "resource_type_specific": "fNIRS Dataset",
+  "sizes": [
+    "312 MB (56 files)"
+  ],
+  "formats": [
+    ".json",
+    ".snirf",
+    ".tsv"
+  ],
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a metaphor comprehension task contrasting novel and familiar metaphors with literal control sentences. The data are raw continuous-wave intensity recordings (760 and 850 nm, NIRx) in SNIRF format, organized in BIDS-NIRS with event markers for four conditions (familiar/novel metaphor, familiar/novel literal). The dataset supports investigation of the neural correlates of figurative language processing.",
+  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx device at 760 and 850 nm, including short-separation detectors and accelerometer/gyroscope auxiliary channels. Participants completed a PsychoPy-delivered task in two counterbalanced runs with blocks of familiar metaphor, familiar literal, novel metaphor and novel literal sentences. Source SNIRF files were converted to BIDS without filtering or resampling.",
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "metaphor comprehension"
+    },
+    {
+      "term": "figurative language"
+    },
+    {
+      "term": "novel metaphor"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    },
+    {
+      "term": "healthy young adults"
+    }
+  ],
+  "source_hash": "27eb33e55a73ccee9b4e087618b18c28021798006a13e2ed49aee2a61f03d7da"
+}
