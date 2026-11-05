@@ -1,0 +1,12 @@
+{
+  "id": "osf_s7pt6",
+  "cid": "osf:s7pt6",
+  "format": "snirf",
+  "n_selected": 55,
+  "n_ok": 55,
+  "n_fail": 0,
+  "subjects": 28,
+  "hours": 7.39,
+  "rt_all": true,
+  "converter_commit": "911207ec88"
+}

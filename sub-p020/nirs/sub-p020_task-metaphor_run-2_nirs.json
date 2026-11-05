@@ -1,0 +1,11 @@
+{
+  "TaskName": "metaphor",
+  "SamplingFrequency": 7.62939,
+  "NIRSChannelCount": 104,
+  "NIRSSourceOptodeCount": 16,
+  "NIRSDetectorOptodeCount": 23,
+  "RecordingDuration": 471.335,
+  "RecordingType": "continuous",
+  "Manufacturer": "NIRx",
+  "TaskDescription": "Novel vs familiar metaphor task (metaphor and literal phrases, familiar and novel), two runs (source folders Run1/Run2)."
+}

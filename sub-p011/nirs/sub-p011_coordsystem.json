@@ -1,0 +1,5 @@
+{
+  "NIRSCoordinateSystem": "Other",
+  "NIRSCoordinateUnits": "mm",
+  "NIRSCoordinateSystemDescription": "Optode positions as stored in the source SNIRF probe (mm), identical for all subjects (NIRx template; digpts.txt is identical in every folder); the frame is not stated in the files."
+}
