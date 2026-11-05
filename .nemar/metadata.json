@@ -1,10 +1,37 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
+  "title": "fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026)",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a task contrasting novel and familiar metaphors with novel and familiar literal sentences. The data are raw continuous-wave intensity recordings (760 and 850 nm, NIRx) in SNIRF format, converted to BIDS-NIRS, with event markers for the four conditions. The dataset supports investigation of the neural correlates of figurative language processing.",
+  "methods_description": "NIRx continuous-wave fNIRS was recorded at 760 and 850 nm over two runs per participant with counterbalanced run order. Short-separation detectors and auxiliary accelerometer/gyroscope channels were included. The task presented familiar metaphor, familiar literal, novel metaphor and novel literal conditions in blocks, with onsets about 5 s apart. Files were converted to BIDS-NIRS without filtering or resampling.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
   "authors": {
     "Anna Schwartz": {},
     "Erin Meier": {}
   },
+  "keywords": [
+    {
+      "term": "fNIRS"
+    },
+    {
+      "term": "metaphor processing"
+    },
+    {
+      "term": "figurative language"
+    },
+    {
+      "term": "novel and familiar metaphors"
+    },
+    {
+      "term": "young adults"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.1016/j.neuropsychologia.2026.109567",
@@ -22,45 +49,35 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "Metaphor Task Data from Younger Adults (fNIRS)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "raw",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "fNIRS Dataset",
   "modalities": [
     "nirs"
   ],
-  "resource_type_specific": "fNIRS Dataset",
   "sizes": [
-    "312 MB (56 files)"
+    "1.72 GB (734 files)"
   ],
   "formats": [
+    ".R",
+    ".acc",
+    ".csv",
+    ".docx",
+    ".hdr",
     ".json",
+    ".mat",
+    ".nirs",
+    ".pdf",
+    ".png",
+    ".py",
+    ".sh",
     ".snirf",
-    ".tsv"
+    ".tri",
+    ".tsv",
+    ".txt",
+    ".wl1",
+    ".wl2",
+    ".xlsx",
+    ".zip"
   ],
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a metaphor comprehension task contrasting novel and familiar metaphors with literal control sentences. The data are raw continuous-wave intensity recordings (760 and 850 nm, NIRx) in SNIRF format, organized in BIDS-NIRS with event markers for four conditions (familiar/novel metaphor, familiar/novel literal). The dataset supports investigation of the neural correlates of figurative language processing.",
-  "methods_description": "Continuous-wave fNIRS was acquired with a NIRx device at 760 and 850 nm, including short-separation detectors and accelerometer/gyroscope auxiliary channels. Participants completed a PsychoPy-delivered task in two counterbalanced runs with blocks of familiar metaphor, familiar literal, novel metaphor and novel literal sentences. Source SNIRF files were converted to BIDS without filtering or resampling.",
-  "keywords": [
-    {
-      "term": "fNIRS"
-    },
-    {
-      "term": "metaphor comprehension"
-    },
-    {
-      "term": "figurative language"
-    },
-    {
-      "term": "novel metaphor"
-    },
-    {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "healthy young adults"
-    }
-  ],
-  "source_hash": "27eb33e55a73ccee9b4e087618b18c28021798006a13e2ed49aee2a61f03d7da"
+  "source_hash": "185c1378abc896bb0dcfe4fb942b18d79de9d7195cfe1cbc77c85c28507eb43d"
 }
