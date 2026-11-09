@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026)",
-  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a task contrasting novel and familiar metaphors with novel and familiar literal sentences. The data are raw continuous-wave intensity recordings (760 and 850 nm, NIRx) in SNIRF format, converted to BIDS-NIRS, with event markers for the four conditions. The dataset supports investigation of the neural correlates of figurative language processing.",
-  "methods_description": "NIRx continuous-wave fNIRS was recorded at 760 and 850 nm over two runs per participant with counterbalanced run order. Short-separation detectors and auxiliary accelerometer/gyroscope channels were included. The task presented familiar metaphor, familiar literal, novel metaphor and novel literal conditions in blocks, with onsets about 5 s apart. Files were converted to BIDS-NIRS without filtering or resampling.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy young adults performing a sentence task contrasting novel and familiar metaphors with literal sentences. Data were recorded with NIRx NIRSport2 devices at 760 and 850 nm across two runs per participant and are organized in BIDS-NIRS (SNIRF) format with event markers for each condition. It supports investigation of the neural correlates of figurative language processing in the frontal and perisylvian cortex.",
+  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, including short-separation detectors) recorded continuous-wave fNIRS at 760 and 850 nm at about 11.2 Hz during a PsychoPy sentence task. The task had four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal. Each participant completed two runs. Data were converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,13 @@
       "term": "figurative language"
     },
     {
-      "term": "novel and familiar metaphors"
+      "term": "novel metaphors"
     },
     {
-      "term": "young adults"
+      "term": "language comprehension"
+    },
+    {
+      "term": "healthy young adults"
     },
     {
       "term": "Spectroscopy, Near-Infrared",
@@ -65,6 +68,7 @@
     ".hdr",
     ".json",
     ".mat",
+    ".md",
     ".nirs",
     ".pdf",
     ".png",
@@ -79,5 +83,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "185c1378abc896bb0dcfe4fb942b18d79de9d7195cfe1cbc77c85c28507eb43d"
+  "source_hash": "1d9b6a2aad266cbb756bcf10f6059ef79755d224a7231922941bb502298b4287"
 }
