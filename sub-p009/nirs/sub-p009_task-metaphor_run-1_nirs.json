@@ -7,5 +7,8 @@
   "RecordingDuration": 432.144,
   "RecordingType": "continuous",
   "Manufacturer": "NIRx",
-  "TaskDescription": "Novel vs familiar metaphor task (metaphor and literal phrases, familiar and novel), two runs (source folders Run1/Run2)."
+  "TaskDescription": "Novel vs familiar metaphor task (metaphor and literal phrases, familiar and novel), two runs (source folders Run1/Run2).",
+  "ManufacturersModelName": "NIRSport2",
+  "NIRSPlacementScheme": "montage relative to the 10-20 system, with reference to Cz, over IFG pars triangularis and opercularis, precentral gyrus, mid-to-posterior STG (see README)",
+  "CapManufacturer": "EasyCap"
 }

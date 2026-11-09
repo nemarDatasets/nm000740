@@ -1,3 +1,10 @@
+1.0.2
+  - Paper/report match (Bruno 2026-11-08): code/paper_match/ (match.json: the facts-lane match made against commit 7be90f34ea82; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
+  - sourcedata/paper/ added: 10.1016_j.neuropsychologia.2026.109567.txt (CC-BY).
+  - dataset_description.json: EthicsApprovals added (only fields that were missing).
+  - *_nirs.json: CapManufacturer, ManufacturersModelName, NIRSPlacementScheme added to 55 sidecar files (descriptive fields stated by the paper); no value from the data changed.
+  - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
+
 1.0.1
   - sourcedata/ added: the original release files exactly as downloaded (808 files, 1,518,470,594 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 911207ec88, dataset config, census inputs, run.sh, gate/QC scripts, review and gate reports.

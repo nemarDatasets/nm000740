@@ -24,5 +24,8 @@
       "URL": "https://osf.io/s7pt6"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuropsychologia.2026.109567)."
+  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuropsychologia.2026.109567).",
+  "EthicsApprovals": [
+    "the procedures approved by the Institutional Review Board at Northeastern University under protocol #21-06-11"
+  ]
 }
