@@ -8,7 +8,13 @@
     "Units": "s"
   },
   "trial_type": {
-    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)"
+    "Description": "Condition / stimulus name as stored in the source file (SNIRF stim name, Homer CondNames or condition index, NIRx trigger code)",
+    "Levels": {
+      "1": "familiar metaphor (MetFam)",
+      "2": "familiar literal (LitFam)",
+      "3": "novel metaphor (MetNov)",
+      "4": "novel literal (LitNov)"
+    }
   },
   "value": {
     "Description": "Stimulus amplitude / marker value as stored in the source file"
