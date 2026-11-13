@@ -2,7 +2,7 @@
 
 - Paper: Anna M. Schwartz (first author) (2026). The neural correlates of novel versus familiar metaphors in healthy young adults: A functional near-infrared spectroscopy study. Neuropsychologia. https://doi.org/10.1016/j.neuropsychologia.2026.109567
 - Association: confirmed (data statement: OSF component s7pt6 holds the raw fNIRS data of the metaphor task of the 28 young adults (k 9) / deposit ReferencesAndLinks https://osf.io/s7pt6 [...]; N: 28 volunteers / deposit 28 sub-* folders, 55 snirf (2 runs); task: novel vs familiar metaphors vs literal sentences, two fNIRS runs / deposit TaskName metaphor, run-1/run-2; device: two daisy-chained NIRx NIRSport2 8x8, 16 sources x 16 detectors, 44 long + 8 short channels, 760/850 nm, 11.2 Hz / deposit NIRx NIRSport 2; 16 sources, [...]; authors: Schwartz A.M. (first author), Meier E. (Northeastern University) / deposit Authors: Anna Schwartz; Erin Meier).
-- Match made by the facts lane against commit 7be90f34ea82d52eac5c95e8850c76cca394469b; written into the deposit by the paperenrich writer lane (subagent 9150a19c).
+- Checked against commit 7be90f34ea82 of this dataset.
 - Licence of the copy used: CC-BY.
 - Quotes are verbatim from the paper/report; quotes that the privacy screen flags are withheld (source/page kept).
 - Verdicts: agree = same value; fill = stated by the paper/report, missing in the deposit; disagree = different value (the data are kept; see README Known issues).
