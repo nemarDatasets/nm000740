@@ -1,4 +1,6 @@
-# fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026)
+# fNIRS with motion of novel and familiar metaphor and literal phrase processing in young adults (Schwartz et al. 2026)
+
+[![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuropsychologia.2026.109567-blue)](https://doi.org/10.1016/j.neuropsychologia.2026.109567)
 
 Private NEMAR copy of a public fNIRS data release, converted to BIDS-NIRS (BIDS 1.10, SNIRF). It is not for publication by this deposit; please obtain and cite the original release.
 
