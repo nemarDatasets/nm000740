@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion of novel and familiar metaphor and literal phrase processing in young adults (Schwartz et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings with accelerometer and gyroscope auxiliary channels from 28 healthy young adults performing a task that contrasts novel and familiar metaphors with novel and familiar literal phrases. Data were collected in two runs per participant with a NIRx NIRSport2 system and are provided in BIDS-NIRS (SNIRF) format with event timing. It supports investigation of the neural correlates of figurative language processing.",
-  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, 760 and 850 nm) were used, with 44 long and 8 short-separation channels. Participants completed two runs of a task presenting familiar metaphor, familiar literal, novel metaphor and novel literal phrases. Recordings are raw continuous-wave intensity, and the montage was positioned relative to the 10-20 system over left frontal regions.",
+  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings with accelerometer and gyroscope motion channels from 28 healthy young adults performing a sentence processing task. The task contrasted novel and familiar metaphors with novel and familiar literal phrases. The data are in BIDS-NIRS (SNIRF) format with behavioral event timing. They support investigation of the neural correlates of metaphor processing, particularly in left frontal language regions.",
+  "methods_description": "Data were recorded with two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, 760/850 nm, 11.2 Hz) in two runs per participant. Participants viewed novel and familiar metaphors and literal phrases presented with PsychoPy. The optode montage was placed relative to the 10-20 system using EasyCap caps, and short-separation detectors were included.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -18,18 +18,19 @@
       "term": "metaphor processing"
     },
     {
-      "term": "figurative language"
+      "term": "language"
     },
     {
-      "term": "novel and familiar metaphors"
+      "term": "novel metaphor"
+    },
+    {
+      "term": "familiar metaphor"
     },
     {
       "term": "young adults"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "Near-Infrared Spectroscopy"
     }
   ],
   "related_identifiers": [
@@ -86,5 +87,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "f559fc4f05f23607ad6b7cd50f9fb39520c8f12a34b53e5ed1a0baed716731ae"
+  "source_hash": "994e154471d9a2158b07d321e486ff0012ebe039ae31c93018a452197a9618f0"
 }
