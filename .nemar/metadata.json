@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "fNIRS with motion of novel and familiar metaphor and literal phrase processing in young adults (Schwartz et al. 2026)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings, with accelerometer and gyroscope motion channels, from 28 healthy young adults who processed novel and familiar metaphors and literal phrases. Data were acquired with a NIRx NIRSport2 system over two runs per participant and converted to BIDS-NIRS (SNIRF). The dataset supports study of the neural correlates of figurative language processing.",
-  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, 760 and 850 nm, 11.2 Hz) recorded continuous-wave fNIRS during a PsychoPy sentence task with four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal. Each participant completed two runs, and the optode montage was placed relative to the 10-20 system over left frontal regions.",
+  "description": "This dataset contains raw continuous-wave fNIRS recordings and behavioral data from 28 healthy young adults performing a task that contrasted novel and familiar metaphors with novel and familiar literal phrases. Recordings were acquired with daisy-chained NIRx NIRSport2 systems (760/850 nm) over frontal and temporal language regions across two runs, with auxiliary accelerometer and gyroscope channels retained. The data were converted to BIDS-NIRS (SNIRF) and support investigation of the neural correlates of figurative language processing.",
+  "methods_description": "Two fNIRS runs per participant were recorded with two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, 44 long and 8 short channels, 760/850 nm, 11.2 Hz). Participants processed familiar and novel metaphors and literal phrases presented in blocks. Accelerometer and gyroscope signals were recorded as auxiliary channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,7 +21,7 @@
       "term": "figurative language"
     },
     {
-      "term": "novel metaphor"
+      "term": "novel and familiar metaphors"
     },
     {
       "term": "language comprehension"
@@ -84,5 +84,5 @@
     ".xlsx",
     ".zip"
   ],
-  "source_hash": "03c1fa999322ba3dda72a7fdadfedd3809e53fe4f51612312d7db1fdbab1237a"
+  "source_hash": "2ce5c6df4e01ebe4eac920ed99fc9b3d6d388342a6b670817d29c12390a1e621"
 }
