@@ -1,3 +1,7 @@
+1.0.12 2026-11-28
+  - SNIRF metaDataTags MeasurementDate/MeasurementTime set to 'unknown' and scans acq_time set to n/a (identifier screen: acquisition dates).
+  - Added missing recording sub-p027/nirs/sub-p027_task-metaphor_run-2_nirs.snirf (from clean tree sub-NUHC30/nirs/sub-NUHC30_task-metaphor_run-2_nirs.snirf).
+  - Data arrays unchanged; all recordings verified byte-identical to the source conversion.
 1.0.11
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README); the licence of the source permits redistribution
 

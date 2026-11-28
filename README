@@ -83,3 +83,8 @@ This component contains the behavioral data (output in .csv files) and raw fNIRS
 - Paper/report check, device.sampling_rate_hz: the paper states 11.2 (doi:10.1016/j.neuropsychologia.2026.109567, page 18, paragraph 47); the deposited data show 7.62939. The data were kept as released (raw data are the reference).
 - Paper/report check, placement.n_detectors: the paper states 16 (doi:10.1016/j.neuropsychologia.2026.109567, page 18, paragraph 47); the deposited data show 23 (match note: one detector served the 8 short-distance channels; the files list 23 detectors (D16-D23 short)). The data were kept as released (raw data are the reference).
 - Paper/report check, placement.n_channels: the paper states 44 (doi:10.1016/j.neuropsychologia.2026.109567, page 18, paragraph 47); the deposited data show 52 (match note: long channels; plus 8 short-distance channels). The data were kept as released (raw data are the reference).
+
+## Update 2026-11-28
+- Measurement date and time are removed from every SNIRF file (metaDataTags MeasurementDate and MeasurementTime now read 'unknown') and acq_time in the scans tables is n/a. No data value changed.
+- Added the recording sub-p027/nirs/sub-p027_task-metaphor_run-2_nirs.snirf (from clean tree sub-NUHC30/nirs/sub-NUHC30_task-metaphor_run-2_nirs.snirf), which was missing from this copy; its data are byte-identical to the source run.
+
