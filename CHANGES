@@ -1,3 +1,12 @@
+1.0.13 2026-12-02
+  - Enrichment: Name 'Metaphor Task Data from Younger Adults (fNIRS)' -> author title.
+  - Enrichment: README citation section.
+  - Enrichment: README licence/ethics status.
+  - Enrichment: README at-a-glance.
+  - Enrichment: removed 4 doc/image files.
+  - Enrichment: removed stale file reference sourcedata/paper/10.1016_j.neuropsychologia.2026.109567.pdf from README.
+  - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
+
 1.0.12 2026-11-28
   - SNIRF metaDataTags MeasurementDate/MeasurementTime set to 'unknown' and scans acq_time set to n/a (identifier screen: acquisition dates).
   - Added missing recording sub-p027/nirs/sub-p027_task-metaphor_run-2_nirs.snirf (from clean tree sub-NUHC30/nirs/sub-NUHC30_task-metaphor_run-2_nirs.snirf).

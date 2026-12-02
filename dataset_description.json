@@ -1,5 +1,5 @@
 {
-  "Name": "Metaphor Task Data from Younger Adults (fNIRS)",
+  "Name": "Metaphor Task Data from Younger Adults",
   "BIDSVersion": "1.10.0",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
@@ -31,5 +31,5 @@
   "Funding": [
     "National Institute on Deafness and Other Communication Disorders, R21DC020546"
   ],
-  "Version": "1.0.12"
+  "Version": "1.0.13"
 }
