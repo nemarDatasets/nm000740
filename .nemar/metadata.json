@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Metaphor Task Data from Younger Adults (fNIRS)",
-  "description": "This dataset contains functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy young adults performing a sentence-processing task contrasting novel and familiar metaphors with novel and familiar literal phrases. Data were acquired with two daisy-chained NIRx NIRSport2 units over bilateral frontal and temporal regions, in two runs per participant. The release includes SNIRF recordings converted to BIDS-NIRS, event timing, and accelerometer/gyroscope auxiliary channels.",
-  "methods_description": "Continuous-wave fNIRS was recorded with two daisy-chained NIRx NIRSport2 8x8 units (16 sources, 16 detectors, 44 long and 8 short channels) at 760 and 850 nm, sampled at about 11.2 Hz. Each participant completed two runs of a task with familiar metaphor, familiar literal, novel metaphor and novel literal conditions, presented in blocks.",
+  "title": "Metaphor Task Data from Younger Adults",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) and behavioral data from 28 healthy younger adults performing a sentence task contrasting novel and familiar metaphors with literal sentences. Data were recorded with NIRx NIRSport2 devices (760/850 nm) across two runs and are provided in BIDS-NIRS format (SNIRF) with event markers for the four conditions. The dataset supports investigation of the neural correlates of figurative language processing.",
+  "methods_description": "Participants completed a metaphor task with four conditions (familiar metaphor, familiar literal, novel metaphor, novel literal) across two fNIRS runs. Data were acquired with two daisy-chained NIRx NIRSport2 8x8 systems (16 sources, 16 detectors, including short-separation detectors) at 760 and 850 nm. Raw continuous-wave intensity was converted to SNIRF without filtering or resampling.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,13 +15,13 @@
       "term": "fNIRS"
     },
     {
-      "term": "metaphor processing"
+      "term": "metaphor"
     },
     {
-      "term": "language"
+      "term": "figurative language"
     },
     {
-      "term": "novel metaphor"
+      "term": "language comprehension"
     },
     {
       "term": "healthy young adults"
@@ -61,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "1.72 GB (734 files)"
+    "2.03 GB (790 files)"
   ],
   "formats": [
     ".R",
@@ -73,8 +73,6 @@
     ".mat",
     ".md",
     ".nirs",
-    ".pdf",
-    ".png",
     ".py",
     ".sh",
     ".snirf",
@@ -87,5 +85,5 @@
     ".yml",
     ".zip"
   ],
-  "source_hash": "422f0cca90000c26ff93cb0fd77f0a7bde96ab2004124982d1a5b5843a6250d9"
+  "source_hash": "a1944d9daf27c954a2469eabaa63d9d4b40da4da59a4aaa7b21ec620f5f0dd2e"
 }
