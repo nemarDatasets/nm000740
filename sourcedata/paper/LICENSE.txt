@@ -1,9 +1,0 @@
-Paper: The neural correlates of novel versus familiar metaphors in healthy young adults: A functional near-infrared spectroscopy study
-DOI: https://doi.org/10.1016/j.neuropsychologia.2026.109567
-Journal / year: Neuropsychologia 2026
-File: 10.1016_j.neuropsychologia.2026.109567.pdf (sha256 40146fcb2ec5efae5275ca3097c15a414276466256a1b61ffad91cce0b77aca6, 1105658 bytes)
-Downloaded from: https://www.biorxiv.org/content/biorxiv/early/2025/10/13/2025.10.12.681881.full.pdf (final URL https://www.biorxiv.org/content/biorxiv/early/2025/10/13/2025.10.12.681881.full.pdf)
-Version: acceptedVersion
-Licence: CC-BY (https://creativecommons.org/licenses/by/4.0/); redistribution allowed.
-Source of the licence statement: OpenAlex work https://openalex.org/W4415116071 location https://doi.org/10.1101/2025.10.12.681881 field "license" = 'cc-by'; retrieved 2026-11-05T11:14:21Z.
-The PDF is included unchanged. Please cite the paper; the licence terms above apply to this file.

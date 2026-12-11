@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Metaphor Task Data from Younger Adults",
-  "description": "Raw functional near-infrared spectroscopy (fNIRS) and behavioral data from 28 healthy younger adults performing a sentence task contrasting novel and familiar metaphors with literal sentences. Data were recorded with NIRx NIRSport2 devices (760/850 nm) across two runs and are provided in BIDS-NIRS format (SNIRF) with event markers for the four conditions. The dataset supports investigation of the neural correlates of figurative language processing.",
-  "methods_description": "Participants completed a metaphor task with four conditions (familiar metaphor, familiar literal, novel metaphor, novel literal) across two fNIRS runs. Data were acquired with two daisy-chained NIRx NIRSport2 8x8 systems (16 sources, 16 detectors, including short-separation detectors) at 760 and 850 nm. Raw continuous-wave intensity was converted to SNIRF without filtering or resampling.",
+  "description": "Raw functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a sentence comprehension task contrasting novel and familiar metaphors with literal sentences across two runs (56 SNIRF recordings, 7.52 h). Data were acquired with NIRx NIRSport2 devices (760 and 850 nm) and converted to BIDS-NIRS format with condition event markers and NeuralReport quality-control derivatives.",
+  "methods_description": "Participants completed a metaphor comprehension task across four conditions (familiar metaphor, familiar literal, novel metaphor, novel literal) over two fNIRS runs. Signals were acquired using two daisy-chained NIRx NIRSport2 8x8 systems (16 sources, 23 detector channel indices including 8 short-separation channels, 52 pairs x 2 wavelengths = 104 continuous-wave channels at 7.6294 Hz) and formatted as BIDS-NIRS SNIRF 1.1 with acquisition timestamps removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -64,26 +64,15 @@
     "2.03 GB (790 files)"
   ],
   "formats": [
-    ".R",
-    ".acc",
-    ".csv",
-    ".docx",
-    ".hdr",
+    ".html",
     ".json",
-    ".mat",
     ".md",
-    ".nirs",
     ".py",
     ".sh",
     ".snirf",
-    ".tri",
     ".tsv",
     ".txt",
-    ".wl1",
-    ".wl2",
-    ".xlsx",
-    ".yml",
-    ".zip"
+    ".yml"
   ],
   "source_hash": "a1944d9daf27c954a2469eabaa63d9d4b40da4da59a4aaa7b21ec620f5f0dd2e"
 }

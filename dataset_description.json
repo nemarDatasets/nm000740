@@ -13,23 +13,24 @@
   ],
   "GeneratedBy": [
     {
-      "Name": "fnirs_bids converter (ieeg-discovery-agent, scripts/fnirs_bids)",
+      "Name": "fnirs_bids converter (scripts/fnirs_bids)",
       "Version": "911207ec88",
       "CodeURL": "https://github.com/nemarDatasets/nm000740/tree/main/code",
-      "Description": "Conversion of the public release to BIDS-NIRS"
+      "Description": "Conversion of the public OSF fNIRS release (https://osf.io/s7pt6) to BIDS-NIRS (SNIRF 1.1) with coarsened/removed acquisition timestamps"
     }
   ],
   "SourceDatasets": [
     {
-      "URL": "https://osf.io/s7pt6"
+      "URL": "https://osf.io/s7pt6",
+      "Version": "2026-08-23"
     }
   ],
-  "HowToAcknowledge": "Please cite the original data release and the associated paper (doi:10.1016/j.neuropsychologia.2026.109567).",
+  "HowToAcknowledge": "Please cite Anna Schwartz and Erin Meier (2025), \"Metaphor Task Data from Younger Adults\" (OSF component https://osf.io/s7pt6), and Schwartz, A. M., & Meier, E. L. (2026), Neuropsychologia (https://doi.org/10.1016/j.neuropsychologia.2026.109567).",
   "EthicsApprovals": [
-    "the procedures approved by the Institutional Review Board at Northeastern University under protocol #21-06-11"
+    "All participants provided written consent in accordance with the policies of the Declaration of Helsinki of 1975 and the procedures approved by the Institutional Review Board at Northeastern University under protocol #21-06-11."
   ],
   "Funding": [
     "National Institute on Deafness and Other Communication Disorders, R21DC020546"
   ],
-  "Version": "1.0.13"
+  "Version": "1.0.14"
 }
