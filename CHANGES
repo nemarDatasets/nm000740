@@ -1,4 +1,4 @@
-1.0.14 2026-12-11
+1.0.14 2026-12-12
   - Quarantined and removed uncoarsened native NIRx/SNIRF/archive/workbook files under sourcedata/ and subject_map.tsv so no day-level acquisition timestamps or archives remain in the tree.
   - Confirmed all 56 BIDS SNIRF recordings across 28 participants have MeasurementDate and MeasurementTime set to 'unknown' and unique content checksums (7.5204 hours).
   - Pinned SourceDatasets snapshot Version ('2026-08-23') for OSF component https://osf.io/s7pt6 and recorded the full verbatim Northeastern University IRB sentence (#21-06-11) from Schwartz and Meier (2026) in EthicsApprovals.
