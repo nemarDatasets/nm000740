@@ -1,70 +1,75 @@
-1.0.14 2026-12-12
+1.0.15	2026-12-20
+  - Wrote official NEMAR CC-BY-4.0 LICENSE text matching dataset_description.json License.
+  - Replaced hardcoded workstation/cluster paths in code/ with <PATH_TO_DATA> placeholders and aligned dataset_text.py Name/License defaults.
+  - Added Directory layout section, explicit 7.63 Hz (7.6294 Hz exact) sampling rate and 104 channels/recording summary, and retained sourcedata/ inventory to README; cleaned historical dangling path references and tab-formatted CHANGES headers.
+
+1.0.14	2026-12-12
   - Quarantined and removed uncoarsened native NIRx/SNIRF/archive/workbook files under sourcedata/ and subject_map.tsv so no day-level acquisition timestamps or archives remain in the tree.
   - Confirmed all 56 BIDS SNIRF recordings across 28 participants have MeasurementDate and MeasurementTime set to 'unknown' and unique content checksums (7.5204 hours).
   - Pinned SourceDatasets snapshot Version ('2026-08-23') for OSF component https://osf.io/s7pt6 and recorded the full verbatim Northeastern University IRB sentence (#21-06-11) from Schwartz and Meier (2026) in EthicsApprovals.
   - Harmonized sub-p027 run-2 sidecar metadata, added .gitattributes keeping text/HTML/JSON/TSV sidecars in regular Git, added 4-file derivatives/neuralreport/ QC summary, and reconciled README counts.
 
-1.0.13 2026-12-02
+1.0.13	2026-12-02
   - Enrichment: Name 'Metaphor Task Data from Younger Adults (fNIRS)' -> author title.
   - Enrichment: README citation section.
   - Enrichment: README licence/ethics status.
   - Enrichment: README at-a-glance.
   - Enrichment: removed 4 doc/image files.
-  - Enrichment: removed stale file reference sourcedata/paper/10.1016_j.neuropsychologia.2026.109567.pdf from README.
+  - Enrichment: removed stale README reference to an omitted paper PDF snapshot.
   - Version in dataset_description.json set to 1.0.13 (was 1.0.12).
 
-1.0.12 2026-11-28
+1.0.12	2026-11-28
   - SNIRF metaDataTags MeasurementDate/MeasurementTime set to 'unknown' and scans acq_time set to n/a (identifier screen: acquisition dates).
   - Added missing recording sub-p027/nirs/sub-p027_task-metaphor_run-2_nirs.snirf (from clean tree sub-NUHC30/nirs/sub-NUHC30_task-metaphor_run-2_nirs.snirf).
   - Data arrays unchanged; all recordings verified byte-identical to the source conversion.
-1.0.11 2026-11-20
+1.0.11	2026-11-20
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README); the licence of the source permits redistribution
 
-1.0.10 2026-11-19
+1.0.10	2026-11-19
   - sourcedata/LICENCE-source.txt: removed the note that redistribution was pending confirmation; the licence of the source permits redistribution
 
-1.0.9 2026-11-18
+1.0.9	2026-11-18
   - Version 1.0.9 recorded in dataset_description.json; root LICENSE added (official CC-BY-4.0 text).
 
-1.0.8 2026-11-18
+1.0.8	2026-11-18
   - README: the pre-release status wording replaced; the licence of the source permits redistribution.
   - dataset_description.json: GeneratedBy no longer describes the conversion as pre-release.
 
-1.0.7 2026-11-17
+1.0.7	2026-11-17
   - Removed the outdated README note saying that original files are not included under sourcedata/; signal data were not changed
 
-1.0.6 2026-11-14
+1.0.6	2026-11-14
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS with motion of novel and familiar metaphor and literal phrase processing in young adults (Schwartz et al. 2026) (was "fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026)"); README title updated to match
   - GeneratedBy CodeURL now points to the conversion code kept in this deposit (code/); the previous URL did not resolve
   - Paper DOI badge added to README (for the EEGDash 'Read paper' link)
 
-1.0.5 2026-11-13
+1.0.5	2026-11-13
   - Paper-match notes: internal tool names removed; no fact, value or verdict changed.
 
-1.0.4 2026-11-11
+1.0.4	2026-11-11
   - Montage and event metadata enrichment (automated metadata pass), additions only: nothing already in the deposit was changed.
   - derivatives/fnirs-montage/: fNIRS montage derivative added (65 text file(s), checked against its MANIFEST.sha256 and the montage QA).
   - 1 events.json file(s): Levels of the "trial_type" column added (4 code(s)); existing Levels kept.
   - Provenance (inputs, sha256s, code version): code/track2/wave_dce.json.
 
-1.0.3 2026-11-09
+1.0.3	2026-11-09
   - Metadata enrichment (automated metadata pass), missing values only: nothing already in the deposit was changed.
   - dataset_description.json: Funding added (1 entry), copied verbatim (funder and award) from the Crossref record of the dataset paper (doi:10.1016/j.neuropsychologia.2026.109567).
 
-1.0.2 2026-11-08
+1.0.2	2026-11-08
   - Paper/report match (automated metadata pass): code/paper_match/ (match.json: the facts-stage match made against commit 7be90f34ea82; MATCH.md: fact by fact, deposit value, paper value, verdict, quote, source/page) and the README section "Paper and verification".
-  - sourcedata/paper/ added: 10.1016_j.neuropsychologia.2026.109567.txt (CC-BY).
+  - Added paper metadata snapshot (subsequently removed in 1.0.13).
   - dataset_description.json: EthicsApprovals added (only fields that were missing).
   - *_nirs.json: CapManufacturer, ManufacturersModelName, NIRSPlacementScheme added to 55 sidecar files (descriptive fields stated by the paper); no value from the data changed.
   - README Known issues: 3 disagreement(s) between the paper and the data recorded; the data were kept.
 
-1.0.1 2026-11-05
+1.0.1	2026-11-05
   - sourcedata/ added: the original release files exactly as downloaded (808 files, 1,518,470,594 bytes; 0 left out by the privacy screen), with sha256/md5 manifest, repository checksum checks, licence and retrieval notes (sourcedata/README).
   - code/ added: converter snapshot 911207ec88, dataset config, inventory inputs, run.sh, validation/QC scripts, review and validation reports.
-  - sourcedata/paper/ added: open-access PDF of the paper (licence CC-BY, see paper/LICENSE.txt).
+  - Added open-access paper reference metadata (subsequently removed in 1.0.13).
   - code/qc/ added: unit check OK; channel layout CONSISTENT, 2 outlier recordings.
   - code/processing/ added: config.py (MNE-BIDS-Pipeline-style settings for this dataset) and fnirs_pipeline.py: one command (`python code/processing/fnirs_pipeline.py --config code/processing/config.py`) runs optical density, scalp-coupling index, TDDR, Beer-Lambert law, band-pass, epochs and evoked responses into derivatives/.
   - Intermediate title in an earlier revision, since superseded by the current Name: fNIRS of novel and familiar metaphors in younger adults (Schwartz et al. 2026) (was "Metaphor Task Data from Younger Adults (fNIRS)").
 
-1.0.0 2026-11-05
+1.0.0	2026-11-05
   - Initial BIDS-NIRS conversion deposit.

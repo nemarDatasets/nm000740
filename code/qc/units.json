@@ -1,7 +1,7 @@
 {
  "id": "osf_s7pt6",
  "qc_version": "qc-1",
- "tree": "/voyager/ceph/groups/sdp190/bpinto/fnirs-bids-20261104/work/osf_s7pt6/bids",
+ "tree": "<PATH_TO_DATA>",
  "n_recordings": 55,
  "n_read": 55,
  "read_errors": [],

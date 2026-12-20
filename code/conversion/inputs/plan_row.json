@@ -13,6 +13,6 @@
  "size_gb": "1.52",
  "n_files": "808",
  "bids_compliant": "no",
- "local_path": "/voyager/ceph/groups/sdp190/bpinto/fnirs500-20261103/data/osf/s7pt6",
+ "local_path": "<PATH_TO_DATA>",
  "title": "Metaphor Task Data from Younger Adults"
 }
