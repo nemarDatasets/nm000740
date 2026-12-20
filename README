@@ -65,10 +65,11 @@ nm000740/
 ├── participants.tsv
 ├── participants.json
 ├── task-metaphor_events.json
-├── sub-p001/ .. sub-p028/        # 28 participant directories (56 SNIRF runs under nirs/)
+├── sub-p001/ .. sub-p028/        # 28 participant directories
+│   └── nirs/                     # 56 runs (run-1, run-2): *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
 ├── derivatives/
 │   ├── fnirs-montage/            # Optode and channel montage coordinate tables
-│   └── neuralreport/             # 4-file NeuralReport QC summary (7.5204 h, 0 corrupt runs)
+│   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
 ├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
 └── sourcedata/
     ├── LICENCE-source.txt
