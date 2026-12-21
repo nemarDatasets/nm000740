@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Metaphor Task Data from Younger Adults",
-  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy young adults performing a sentence comprehension task with familiar and novel metaphorical and literal sentences. Each participant completed two runs recorded with daisy-chained NIRx NIRSport2 systems at 760 and 850 nm. The data are provided in BIDS-NIRS format (SNIRF) with events, optode montage and quality-control derivatives.",
-  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 systems with an EasyCap 10-20 montage recorded continuous-wave fNIRS at 760 and 850 nm (about 7.63 Hz). Each recording had 52 source-detector pairs (104 channels), including 8 short-separation channels. Each participant completed two counterbalanced runs of 60 sentence trials covering four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal.",
+  "description": "Continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy young adults performing a sentence comprehension task with novel and familiar metaphorical and literal sentences. Data were acquired with two daisy-chained NIRx NIRSport2 systems (760 and 850 nm) across two runs per participant and are provided in BIDS-NIRS (SNIRF) format with events, optode montage tables, and a QC summary. The dataset supports investigation of the neural correlates of metaphor processing.",
+  "methods_description": "Two runs per participant of a sentence task with four conditions (familiar metaphor, familiar literal, novel metaphor, novel literal; 60 trials per run) were recorded using two daisy-chained NIRx NIRSport2 8x8 systems in an EasyCap 10-20 montage. The setup had 16 sources, 16 physical detectors and 8 short-separation channels, giving 52 source-detector pairs at 760 and 850 nm. The sampling rate was approximately 7.63 Hz. Acquisition timestamps were removed or coarsened for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,9 +15,7 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
+      "term": "functional near-infrared spectroscopy"
     },
     {
       "term": "metaphor comprehension"
@@ -29,7 +27,7 @@
       "term": "healthy young adults"
     },
     {
-      "term": "language"
+      "term": "BIDS-NIRS"
     }
   ],
   "related_identifiers": [
@@ -74,5 +72,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "1c2f5b9200c3c4c164b6183e8d18ace77e1556bcdeb5e806e0106084a3ed4c9a"
+  "source_hash": "9523d2c07d21c773f813737925aef946058f7ca72dd1fdb845429f762ef579b3"
 }
