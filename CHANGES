@@ -1,3 +1,6 @@
+1.0.17	2026-12-21
+  - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
+
 1.0.16	2026-12-21
   - Sanitized internal pipeline identifiers and repository links in dataset_description.json GeneratedBy and code/ provenance scripts.
 
@@ -7,7 +10,7 @@
   - Added Directory layout section, explicit 7.63 Hz (7.6294 Hz exact) sampling rate and 104 channels/recording summary, and retained sourcedata/ inventory to README; cleaned historical dangling path references and tab-formatted CHANGES headers.
 
 1.0.14	2026-12-12
-  - Quarantined and removed uncoarsened native NIRx/SNIRF/archive/workbook files under sourcedata/ and subject_map.tsv so no day-level acquisition timestamps or archives remain in the tree.
+  - Quarantined and removed uncoarsened native NIRx/SNIRF/archive/workbook files under sourcedata/ and participant_table.tsv so no day-level acquisition timestamps or archives remain in the tree.
   - Confirmed all 56 BIDS SNIRF recordings across 28 participants have MeasurementDate and MeasurementTime set to 'unknown' and unique content checksums (7.5204 hours).
   - Pinned SourceDatasets snapshot Version ('2026-08-23') for OSF component https://osf.io/s7pt6 and recorded the full verbatim Northeastern University IRB sentence (#21-06-11) from Schwartz and Meier (2026) in EthicsApprovals.
   - Harmonized sub-p027 run-2 sidecar metadata, added .gitattributes keeping text/HTML/JSON/TSV sidecars in regular Git, added 4-file derivatives/neuralreport/ QC summary, and reconciled README counts.

@@ -17,7 +17,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 `NIRSCWAMPLITUDE` at 760 and 850 nm)
 - **Participants**: 28 younger adults (`sub-p001` through `sub-p028`, 0 BIDS session levels)
 - **Recordings & duration**: 56 SNIRF recordings (2 runs `run-1` and `run-2` per participant, `task-metaphor`), 7.5204 hours total
-- **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.6294 Hz` exact `SamplingFrequency` measured from SNIRF time vectors)
+- **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.62939 Hz` exact `SamplingFrequency` measured from SNIRF time vectors)
 - **Channels per recording**: `104` `NIRSCWAMPLITUDE` channels per recording (`52` source-detector pairs across `16` sources and `23` detector indices `D1`–`D23` x `2` wavelengths 760 and 850 nm)
 - **Derivatives included**: `derivatives/fnirs-montage/` (optode/channel montage tables) and `derivatives/neuralreport/` (4-file NeuralReport QC summary)
 
@@ -53,6 +53,8 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - **License**: `CC-BY-4.0` (verified via OSF API on component `s7pt6`; full official text in `LICENSE`).
 - **Ethics approval** (verbatim from Schwartz & Meier, *Neuropsychologia*, 2026, Section 2.1):
   > "All participants provided written consent in accordance with the policies of the Declaration of Helsinki of 1975 and the procedures approved by the Institutional Review Board at Northeastern University under protocol #21-06-11."
+
+Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
 
 ## Directory layout
 
