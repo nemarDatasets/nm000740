@@ -1,5 +1,7 @@
 # Metaphor Task Data from Younger Adults
 
+The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
+
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuropsychologia.2026.109567-blue)](https://doi.org/10.1016/j.neuropsychologia.2026.109567)
 
 BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) dataset **"Metaphor Task Data from Younger Adults"** released by Anna Schwartz and Erin Meier on the Open Science Framework (`https://osf.io/s7pt6`, snapshot version `2026-08-23`).
