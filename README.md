@@ -24,7 +24,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 ## Conversion and scope (converted vs. omitted)
 
 ### Converted into BIDS
-- All 56 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (where the upstream `Run2` folder held a duplicate copy of `Run1` SNIRF alongside distinct `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` files), `run-2` was converted from the upstream `Run2` NIRx recording so all 56 runs are distinct (56 unique SHA-256 checksums).
+- All 56 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (converted from the distinct upstream `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` recording), `run-2` was converted from the upstream `Run2` NIRx recording so all 56 runs are distinct (56 unique SHA-256 checksums).
 - Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 56 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
 
 ### Omitted upstream files
@@ -58,3 +58,8 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 The current tree contains 56 SNIRF recordings and no native NIRx headers or archives. Earlier commits include native files and older recording headers. The current SNIRF files were rebuilt in fresh containers to remove residual acquisition dates and clock times.
 
 The montage tables in `derivatives/fnirs-montage/` and the conversion checks in `code/qc/` cover the 55 original SNIRF runs. The report in `derivatives/neuralreport/report.html` covers both runs for all 28 participants. The original conversion reports in `code/review/` describe an earlier 55-recording snapshot, before the second run from NIRx was added. Processing and retrieval dates in provenance records refer to the conversion workflow.
+
+## Channel quality notes
+
+- In `sub-p016` (both `run-1` and `run-2`), channel `S2_D17` (760 nm and 850 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
+- Ten additional channels across the dataset contain partially flat segments; all signal arrays are preserved unmodified.
