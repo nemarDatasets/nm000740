@@ -9,7 +9,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 ## Files
 
 - `montages.tsv`: one row per distinct montage (identical probe positions and labels, rounded to 0.1 mm), with its provenance tier, method, number of recordings and hours.
-- `montage_recordings.tsv`: the montage of every recording (`written` = no when its montage has no usable positions).
+- `montage_recordings.tsv`: the montage of each of the 55 original SNIRF recordings (`written` = no when its montage has no usable positions).
 - `montages/<montage_id>_channels.tsv`: per-channel table of a montage (columns described in `montages/channels.json`); `montages/<montage_id>_optodes.tsv`: its sources and detectors in fsaverage mm with the nearest standard_1005 position.
 - `sub-*/.../*_space-fsaverage_optodes.tsv` and `*_space-fsaverage_coordsystem.json`: one pair for every raw `*_optodes.tsv`, at the same relative path, with the positions of the montage of the recordings that file describes.
 
@@ -23,7 +23,7 @@ fsaverage MRI (FreeSurfer surface RAS) coordinates in millimetres. fsaverage's t
 - **T6** (heuristic): the recordings carry no positions; positions from a source probe file under `sourcedata/` (NIRx probeInfo.mat registered to standard_1005 through its 10-20 reference positions; Homer SD with the T4/T5 heuristics), one geometry for the whole dataset (checked only against the number of sources and detectors of each recording).
 - A `-heuristic` suffix marks positions that are not a measured or reported location. Use T4/T5/T6 positions only for coarse, region-level work.
 
-## This dataset
+## Original conversion before the additional NIRx run
 
 - Montages written: 2 (T2: 1, T4: 1); hours covered (EEGDash census, readable recordings): 7.39.
 - Heuristic tiers present: T4.

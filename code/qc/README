@@ -1,13 +1,5 @@
-# Quality checks of this release (code/qc/)
+# Conversion checks for the original 55 SNIRF runs
 
-## Units and timing (units.json)
+The tables and JSON reports here cover 55 recordings across 28 participants. They predate the addition of the second run reconstructed from native NIRx files. See derivatives/neuralreport/ for quality control covering all 56 current recordings.
 
-- Recordings checked: 56 SNIRF files across 28 participants.
-- Sampling frequency (Hz): 7.62939; time vector units: seconds (s).
-- Events checked: 3420 rows across 56 *_events.tsv files.
-- Declared channel units in *_channels.tsv are preserved from the SNIRF measurement metadata (n/a where unstated by the source format).
-
-## Channel layout (channels.json, recordings.tsv)
-
-- Channels per recording: 104 (52 source-detector pairs across 2 wavelengths: 760,850 nm).
-- See derivatives/neuralreport/ for the dataset-level NeuralReport interactive HTML and JSON quality-control summary.
+The original 55 recordings have 104 continuous-wave channels each, comprising 52 source-detector pairs at 760 and 850 nm. The source did not specify amplitude units for these files. The channel tables use n/a.

@@ -1,12 +1,10 @@
 # Metaphor Task Data from Younger Adults
 
-The original source files (sourcedata/) are not part of this NEMAR copy: they were removed on 2026-12-25. Statements below about sourcedata/ describe earlier versions.
-
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuropsychologia.2026.109567-blue)](https://doi.org/10.1016/j.neuropsychologia.2026.109567)
 
-BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functional near-infrared spectroscopy (fNIRS) dataset **"Metaphor Task Data from Younger Adults"** released by Anna Schwartz and Erin Meier on the Open Science Framework (`https://osf.io/s7pt6`, snapshot version `2026-08-23`).
+This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults performing the metaphor task. Anna Schwartz and Erin Meier released **"Metaphor Task Data from Younger Adults"** on the Open Science Framework (`https://osf.io/s7pt6`, snapshot version `2026-08-23`).
 
-## Upstream source and citation
+## Source
 
 - **Source title**: `"Metaphor Task Data from Younger Adults"`
 - **Source URL & pinned version**: https://osf.io/s7pt6 (OSF component `s7pt6`, snapshot modified `2026-08-23`)
@@ -19,7 +17,7 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 - **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 `NIRSCWAMPLITUDE` at 760 and 850 nm)
 - **Participants**: 28 younger adults (`sub-p001` through `sub-p028`, 0 BIDS session levels)
 - **Recordings & duration**: 56 SNIRF recordings (2 runs `run-1` and `run-2` per participant, `task-metaphor`), 7.5204 hours total
-- **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.62939 Hz` exact `SamplingFrequency` measured from SNIRF time vectors)
+- **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.62939 Hz` rounded `SamplingFrequency` measured from SNIRF time vectors)
 - **Channels per recording**: `104` `NIRSCWAMPLITUDE` channels per recording (`52` source-detector pairs across `16` sources and `23` detector indices `D1`–`D23` x `2` wavelengths 760 and 850 nm)
 - **Derivatives included**: `derivatives/fnirs-montage/` (optode/channel montage tables) and `derivatives/neuralreport/` (4-file NeuralReport QC summary)
 
@@ -27,23 +25,22 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 
 ### Converted into BIDS
 - All 56 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (where the upstream `Run2` folder held a duplicate copy of `Run1` SNIRF alongside distinct `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` files), `run-2` was converted from the upstream `Run2` NIRx recording so all 56 runs are distinct (56 unique SHA-256 checksums).
-- Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 56 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized BIDS participant label (`sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
+- Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 56 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
 
-### Retained in `sourcedata/` vs. omitted upstream files
-- `sourcedata/` retains **2 plain-text provenance files**: `sourcedata/README` (OSF `s7pt6` snapshot metadata and scope notes) and `sourcedata/LICENCE-source.txt` (OSF API `CC-BY-4.0` license record).
-- Uncoarsened upstream archive and native files (raw `.zip` bundles, native NIRx `.hdr`/`.wl1`/`.wl2`/`.tri`/`.acc`/`_probeInfo.mat`/config JSON files, duplicate Homer `.nirs` and raw `.snirf` files, PsychoPy behavioral `.csv` logs and `.docx` notes, group analysis R scripts, `Compiled_Demo_Test_Data_YoungAdults.xlsx`, and subject ID crosswalk tables) are omitted to prevent day-level timestamp and indirect-identifier exposure. All upstream files remain publicly available at https://osf.io/s7pt6.
+### Omitted upstream files
+- The current tree contains the converted recordings only, without a second copy of the native release. Uncoarsened upstream archive and native files (raw `.zip` bundles, native NIRx `.hdr`/`.wl1`/`.wl2`/`.tri`/`.acc`/`_probeInfo.mat`/config JSON files, duplicate Homer `.nirs` and raw `.snirf` files, PsychoPy behavioral `.csv` logs and `.docx` notes, group analysis R scripts, `Compiled_Demo_Test_Data_YoungAdults.xlsx`, and subject ID crosswalk tables) are omitted to prevent day-level timestamp and indirect-identifier exposure. See the OSF source above for the original material.
 
 ## Participants
 
-- `participants.tsv` lists the 28 participants (`sub-p001`..`sub-p028`, `participant_id` column). Per-participant demographic and neuropsychological workbook columns are omitted for privacy; aggregate cohort statistics reported in Schwartz & Meier (2026) are N = 28 healthy right-handed English-speaking adults aged 18–29 years (mean age 23.1, SD 3.1 years).
+- `participants.tsv` lists the 28 participants (`sub-p001`..`sub-p028`, `participant_id` column). Per-participant demographic and neuropsychological workbook columns are omitted for privacy; aggregate cohort statistics reported in Schwartz & Meier (2026) are N = 28 adults aged 18–29 years (mean age 23.1, SD 3.1 years).
 
 ## Channels, optodes, and reconciliation with paper prose
 
-- Each `*_channels.tsv` and `*_nirs.json` sidecar reports `NIRSChannelCount = 104` (52 source-detector pairs at 760 nm and 850 nm), `NIRSSourceOptodeCount = 16`, and `NIRSDetectorOptodeCount = 23` at `SamplingFrequency = 7.63 Hz` (`7.62939 Hz` exact).
+- Each `*_channels.tsv` lists 104 channels. Each `*_nirs.json` reports `NIRSChannelCount = 104` (52 source-detector pairs at 760 nm and 850 nm), `NIRSSourceOptodeCount = 16`, and `NIRSDetectorOptodeCount = 23` at `SamplingFrequency = 7.63 Hz` (`7.62939 Hz` rounded).
 - Reconciliation with Schwartz & Meier (2026):
   1. **Channels & detectors**: The paper reports 16 physical detectors forming 44 long-separation channels plus 8 short-separation channels (8 mm bundle). In NIRx Aurora/SNIRF exports, the 8 short-separation bundle channels are indexed as virtual detectors `D16`–`D23` (`15 + 8 = 23` detector indices; `44 + 8 = 52` pairs x 2 wavelengths = `104` channels per recording).
   2. **Sampling rate**: The paper prose mentions 11.2 Hz, whereas the actual recorded SNIRF time vectors in OSF `s7pt6` sample uniformly at `7.63 Hz` (`7.62939 Hz`) across all 56 runs; raw time vectors are preserved unaltered.
-  3. **Run numbering**: `run-1` and `run-2` match upstream `Run1` and `Run2` folders (run presentation order was counterbalanced across participants).
+  3. **Run numbering**: `run-1` and `run-2` match upstream `Run1` and `Run2` folders.
 
 ## Events
 
@@ -53,29 +50,11 @@ BIDS-NIRS (`BIDSVersion` `1.10.0`, SNIRF 1.1) conversion of the public functiona
 ## Licence and ethics
 
 - **License**: `CC-BY-4.0` (verified via OSF API on component `s7pt6`; full official text in `LICENSE`).
-- **Ethics approval** (verbatim from Schwartz & Meier, *Neuropsychologia*, 2026, Section 2.1):
+- **Ethics approval** (verbatim from Schwartz & Meier, *Neuropsychologia*, 2026, participant consent statement):
   > "All participants provided written consent in accordance with the policies of the Declaration of Helsinki of 1975 and the procedures approved by the Institutional Review Board at Northeastern University under protocol #21-06-11."
 
-Note: Any timestamps appearing in `derivatives/neuralreport/`, `code/`, or `sourcedata/` provenance records reflect automated QC processing or upstream download/retrieval times, not participant recording/acquisition dates.
+## Quality control and provenance
 
-## Directory layout
+The current tree contains 56 SNIRF recordings and no native NIRx headers or archives. Earlier commits include native files and older recording headers. The current SNIRF files were rebuilt in fresh containers to remove residual acquisition dates and clock times.
 
-```text
-nm000740/
-├── dataset_description.json
-├── README
-├── CHANGES
-├── LICENSE
-├── participants.tsv
-├── participants.json
-├── task-metaphor_events.json
-├── sub-p001/ .. sub-p028/        # 28 participant directories
-│   └── nirs/                     # 56 runs (run-1, run-2): *_nirs.snirf, *_nirs.json, *_channels.tsv, *_events.tsv, *_coordsystem.json, *_optodes.tsv
-├── derivatives/
-│   ├── fnirs-montage/            # Optode and channel montage coordinate tables
-│   └── neuralreport/             # dataset_description.json, README.md, summary.json, report.html
-├── code/                         # Sanitized conversion, pipeline, paper_match, processing, and QC scripts
-└── sourcedata/
-    ├── LICENCE-source.txt
-    └── README
-```
+The montage tables in `derivatives/fnirs-montage/` and the conversion checks in `code/qc/` cover the 55 original SNIRF runs. The report in `derivatives/neuralreport/report.html` covers both runs for all 28 participants. The original conversion and paper comparison in `code/review/` and `code/paper_match/` describe an earlier 55-recording snapshot, before the second run from NIRx was added. Processing and retrieval dates in provenance records refer to the conversion workflow.

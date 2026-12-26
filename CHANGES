@@ -1,3 +1,10 @@
+1.0.18	2026-12-26
+  - Rebuilt 56 SNIRF containers to remove residual acquisition timestamps while preserving the data arrays. Native headers and archives remain excluded.
+  - Labelled the previously unnumbered first run and its sidecars consistently. Updated participant documentation, removed a source identifier from the earlier change log and regenerated NeuralReport.
+  - Corrected the README source and scope sections to describe the files shipped in this deposit and cited the public source record.
+  - Removed cross-references to other deposits and personal contact addresses from the shipped conversion and pipeline scripts.
+  - Wrote the official license text matching the declared licence.
+
 1.0.17	2026-12-21
   - 2026-12-25 NEMAR admin edit: removed sourcedata/ (original source files); no recording, channel or event file changed.
   - Sanitized remaining maintainer emails, cluster tokens, and metadata identifiers in code/ and derivatives/.
@@ -27,7 +34,7 @@
 
 1.0.12	2026-11-28
   - SNIRF metaDataTags MeasurementDate/MeasurementTime set to 'unknown' and scans acq_time set to n/a (identifier screen: acquisition dates).
-  - Added missing recording sub-p027/nirs/sub-p027_task-metaphor_run-2_nirs.snirf (from clean tree sub-NUHC30/nirs/sub-NUHC30_task-metaphor_run-2_nirs.snirf).
+  - Added the missing second run from the native NIRx recording.
   - Data arrays unchanged; all recordings verified byte-identical to the source conversion.
 1.0.11	2026-11-20
   - Removed the remaining notes that described this dataset as unpublished (sourcedata/README); the licence of the source permits redistribution
