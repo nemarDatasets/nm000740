@@ -91,3 +91,4 @@
 1.0.0	2026-11-05
   - Initial BIDS-NIRS conversion deposit.
 	- Mark S2_D17 (both wavelengths) as bad (zero_or_no_signal) in sub-p016 run-1 and run-2; document 10 partially-flat channels and clarify sub-p027 run-2 source note in README.
+	- Remove sub-p027 run-2 (duplicated Run1 signals at source; 55 runs retained), mark S8_D19 (760 nm) bad (zero_or_no_signal) in sub-p024 run-1 and run-2, and update README.

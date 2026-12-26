@@ -24,7 +24,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 ## Conversion and scope (converted vs. omitted)
 
 ### Converted into BIDS
-- All 56 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (converted from the distinct upstream `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` recording), `run-2` was converted from the upstream `Run2` NIRx recording so all 56 runs are distinct (56 unique SHA-256 checksums).
+- 55 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (converted from the distinct upstream `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` recording), `run-2` was converted from the upstream `Run2` NIRx recording so 55 unique runs are included (`sub-p027` `run-2` was removed because upstream `Run2` duplicated `Run1` signals).
 - Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 56 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
 
 ### Omitted upstream files
@@ -44,7 +44,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 
 ## Events
 
-- 3,420 event rows across 56 `*_events.tsv` files (60 stimulus events per run in 55 runs, and 120 paired LSL trigger rows representing the 60 stimulus trials in `sub-p027` `run-2`).
+- 3,420 event rows across 55 `*_events.tsv` files (60 stimulus events per run in 55 runs, and 120 paired LSL trigger rows representing the 60 stimulus trials in `sub-p027` `run-2`).
 - Condition mapping (`trial_type` in `task-metaphor_events.json`, derived from upstream PsychoPy logs): `1` = `MetFam` (familiar metaphor sentence), `2` = `LitFam` (familiar literal sentence), `3` = `MetNov` (novel metaphor sentence), `4` = `LitNov` (novel literal sentence).
 
 ## Licence and ethics
