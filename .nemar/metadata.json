@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Metaphor Task Data from Younger Adults",
-  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 younger adults (aged 18-29) performing a sentence-based metaphor task. Participants processed familiar and novel metaphorical and literal sentences across two runs, recorded with two daisy-chained NIRx NIRSport2 systems at 760 and 850 nm. The dataset is a BIDS-NIRS (SNIRF) conversion of the public OSF release and includes montage tables and a quality-control report.",
-  "methods_description": "fNIRS data were acquired with two daisy-chained NIRx NIRSport2 8x8 systems using an EasyCap 10-20 montage, with 16 sources and 16 physical detectors plus 8 short-separation channels, at 760 and 850 nm and about 7.63 Hz sampling. Each participant completed two runs of 60 sentence trials in four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal. Accelerometer and gyroscope auxiliary channels were also recorded.",
+  "description": "Raw continuous-wave fNIRS recordings from 28 healthy younger adults (aged 18-29) performing a sentence-comprehension metaphor task. The task contrasted familiar and novel metaphorical and literal sentences. Data were recorded with two daisy-chained NIRx NIRSport2 systems (760 and 850 nm) and converted to BIDS-NIRS (SNIRF), with montage tables and a quality-control report as derivatives.",
+  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 systems in an EasyCap 10-20 montage recorded 52 source-detector pairs (including 8 short-separation channels) at 760 and 850 nm, sampled at about 7.63 Hz. Each participant completed two runs of 60 sentence trials: familiar metaphor, familiar literal, novel metaphor, and novel literal. Acquisition timestamps were removed or coarsened for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -15,21 +15,24 @@
       "term": "fNIRS"
     },
     {
-      "term": "Spectroscopy, Near-Infrared",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
-    },
-    {
-      "term": "metaphor comprehension"
+      "term": "metaphor processing"
     },
     {
       "term": "figurative language"
     },
     {
-      "term": "language processing"
+      "term": "novel versus familiar metaphors"
+    },
+    {
+      "term": "language comprehension"
     },
     {
       "term": "healthy young adults"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     }
   ],
   "related_identifiers": [
@@ -74,5 +77,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "70d93033dd2eb775935e2a956a7b3afa94fa101350de0b0d40a9a7ab3f541d1e"
+  "source_hash": "b8a810802a2130e3078c602b7a8b556b52526c955cabbf1de6ca723b83b39910"
 }
