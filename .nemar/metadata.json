@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Metaphor Task Data from Younger Adults",
-  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a sentence-comprehension task with novel and familiar metaphors and literal control sentences. Each participant completed two runs, recorded with two daisy-chained NIRx NIRSport2 systems at 760 and 850 nm. The data are provided in BIDS-NIRS (SNIRF) format with events, montage tables and a quality-control report.",
-  "methods_description": "fNIRS was recorded with two daisy-chained NIRx NIRSport2 8x8 systems on an EasyCap 10-20 montage at about 7.63 Hz. Each recording has 52 source-detector pairs (44 long-separation and 8 short-separation channels) at 760 and 850 nm. Each participant completed two runs of 60 sentence trials: familiar metaphor, familiar literal, novel metaphor and novel literal. Acquisition timestamps were removed for privacy.",
+  "description": "Raw continuous-wave functional near-infrared spectroscopy (fNIRS) recordings from 28 healthy younger adults performing a sentence-based metaphor task. Participants read familiar and novel metaphorical and literal sentences across two runs, recorded with two daisy-chained NIRx NIRSport2 systems at 760 and 850 nm. The data are converted to BIDS-NIRS (SNIRF) with montage tables and a NeuralReport quality-control summary.",
+  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 systems with an EasyCap 10-20 montage recorded 52 source-detector channel pairs (44 long-separation and 8 short-separation) at 760 and 850 nm. The sampling rate was approximately 7.63 Hz. Each of the 28 participants completed two runs of 60 sentence trials in four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal. Auxiliary accelerometer and gyroscope channels were also recorded. Acquisition timestamps were removed for privacy.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,13 +21,15 @@
       "term": "figurative language"
     },
     {
-      "term": "near-infrared spectroscopy"
+      "term": "language processing"
+    },
+    {
+      "term": "Spectroscopy, Near-Infrared",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D019265"
     },
     {
       "term": "healthy young adults"
-    },
-    {
-      "term": "language"
     }
   ],
   "related_identifiers": [
@@ -59,7 +61,7 @@
     "nirs"
   ],
   "sizes": [
-    "2.03 GB (792 files)"
+    "2.34 GB (848 files)"
   ],
   "formats": [
     ".html",
@@ -72,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "cf3429dfd5002d7c27c89209501b8099f9f3d8b28e7b07cd140bb9beb3d8781b"
+  "source_hash": "b788df2940fd1feb9a88014a8266962e961124d702b7435102007752b93805de"
 }
