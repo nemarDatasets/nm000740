@@ -16,7 +16,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 
 - **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 `NIRSCWAMPLITUDE` at 760 and 850 nm)
 - **Participants**: 28 younger adults (`sub-p001` through `sub-p028`, 0 BIDS session levels)
-- **Recordings & duration**: 56 SNIRF recordings (2 runs `run-1` and `run-2` per participant, `task-metaphor`), 7.5204 hours total
+- **Recordings & duration**: 55 SNIRF recordings (2 runs `run-1` and `run-2` per participant, `task-metaphor`), 7.5204 hours total
 - **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.62939 Hz` rounded `SamplingFrequency` measured from SNIRF time vectors)
 - **Channels per recording**: `104` `NIRSCWAMPLITUDE` channels per recording (`52` source-detector pairs across `16` sources and `23` detector indices `D1`–`D23` x `2` wavelengths 760 and 850 nm)
 - **Derivatives included**: `derivatives/fnirs-montage/` (optode/channel montage tables) and `derivatives/neuralreport/` (4-file NeuralReport QC summary)
@@ -25,7 +25,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 
 ### Converted into BIDS
 - 55 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`, `run-1` and `run-2`). For 55 runs, upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels); for `sub-p027` `run-2` (converted from the distinct upstream `Run2` NIRx raw `.wl1`/`.wl2`/`.hdr` recording), `run-2` was converted from the upstream `Run2` NIRx recording so 55 unique runs are included (`sub-p027` `run-2` was removed because upstream `Run2` duplicated `Run1` signals).
-- Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 56 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
+- Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 55 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
 
 ### Omitted upstream files
 - The current tree contains the converted recordings only, without a second copy of the native release. Uncoarsened upstream archive and native files (raw `.zip` bundles, native NIRx `.hdr`/`.wl1`/`.wl2`/`.tri`/`.acc`/`_probeInfo.mat`/config JSON files, duplicate Homer `.nirs` and raw `.snirf` files, PsychoPy behavioral `.csv` logs and `.docx` notes, group analysis R scripts, `Compiled_Demo_Test_Data_YoungAdults.xlsx`, and subject ID crosswalk tables) are omitted to prevent day-level timestamp and indirect-identifier exposure. See the OSF source above for the original material.
@@ -39,7 +39,7 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 - Each `*_channels.tsv` lists 104 channels. Each `*_nirs.json` reports `NIRSChannelCount = 104` (52 source-detector pairs at 760 nm and 850 nm), `NIRSSourceOptodeCount = 16`, and `NIRSDetectorOptodeCount = 23` at `SamplingFrequency = 7.63 Hz` (`7.62939 Hz` rounded).
 - Reconciliation with Schwartz & Meier (2026):
   1. **Channels & detectors**: The paper reports 16 physical detectors forming 44 long-separation channels plus 8 short-separation channels (8 mm bundle). In NIRx Aurora/SNIRF exports, the 8 short-separation bundle channels are indexed as virtual detectors `D16`–`D23` (`15 + 8 = 23` detector indices; `44 + 8 = 52` pairs x 2 wavelengths = `104` channels per recording).
-  2. **Sampling rate**: The paper prose mentions 11.2 Hz, whereas the actual recorded SNIRF time vectors in OSF `s7pt6` sample uniformly at `7.63 Hz` (`7.62939 Hz`) across all 56 runs; raw time vectors are preserved unaltered.
+  2. **Sampling rate**: The paper prose mentions 11.2 Hz, whereas the actual recorded SNIRF time vectors in OSF `s7pt6` sample uniformly at `7.63 Hz` (`7.62939 Hz`) across all 55 runs; raw time vectors are preserved unaltered.
   3. **Run numbering**: `run-1` and `run-2` match upstream `Run1` and `Run2` folders.
 
 ## Events
@@ -55,11 +55,13 @@ This BIDS-NIRS conversion contains 56 raw fNIRS runs from 28 younger adults perf
 
 ## Quality control and provenance
 
-The current tree contains 56 SNIRF recordings and no native NIRx headers or archives. Earlier commits include native files and older recording headers. The current SNIRF files were rebuilt in fresh containers to remove residual acquisition dates and clock times.
+The current tree contains 55 SNIRF recordings and no native NIRx headers or archives. Earlier commits include native files and older recording headers. The current SNIRF files were rebuilt in fresh containers to remove residual acquisition dates and clock times.
 
 The montage tables in `derivatives/fnirs-montage/` and the conversion checks in `code/qc/` cover the 55 original SNIRF runs. The report in `derivatives/neuralreport/report.html` covers both runs for all 28 participants. The original conversion reports in `code/review/` describe an earlier 55-recording snapshot, before the second run from NIRx was added. Processing and retrieval dates in provenance records refer to the conversion workflow.
 
 ## Channel quality notes
+
+- In `sub-p024` (both `run-1` and `run-2`), channel `S8_D19` (760 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
 
 - In `sub-p016` (both `run-1` and `run-2`), channel `S2_D17` (760 nm and 850 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
 - Ten additional channels across the dataset contain partially flat segments; all signal arrays are preserved unmodified.
