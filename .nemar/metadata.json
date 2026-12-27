@@ -1,7 +1,7 @@
 {
   "version": "2.0",
   "pipeline_stage": "validated",
-  "title": "Metaphor Task Data from Younger Adults",
+  "title": "Metaphor Task Data from Younger Adults: fNIRS recordings",
   "description": "Raw continuous-wave fNIRS recordings from 28 healthy younger adults (aged 18-29) performing a sentence-based metaphor task with familiar and novel metaphorical and literal sentences. Data were acquired with two daisy-chained NIRx NIRSport2 systems (760 and 850 nm) and converted to BIDS-NIRS (SNIRF), with events, montage derivatives and a quality-control report.",
   "methods_description": "fNIRS was recorded with two daisy-chained NIRx NIRSport2 8x8 systems in an EasyCap 10-20 montage, with 52 source-detector pairs (including 8 short-separation channels) at 760 and 850 nm, sampled at about 7.63 Hz. Each participant completed two runs of 60 sentence trials in four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal.",
   "license": "CC-BY-4.0",

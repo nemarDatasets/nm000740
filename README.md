@@ -1,4 +1,4 @@
-# Metaphor Task Data from Younger Adults
+# Metaphor Task Data from Younger Adults: fNIRS recordings
 
 [![Paper DOI](https://img.shields.io/badge/Paper%20DOI-10.1016%2Fj.neuropsychologia.2026.109567-blue)](https://doi.org/10.1016/j.neuropsychologia.2026.109567)
 
@@ -16,7 +16,7 @@ This BIDS-NIRS conversion contains 55 raw fNIRS runs from 28 younger adults perf
 
 - **Modality & data state**: Raw continuous-wave fNIRS (`DatasetType: "raw"`, SNIRF `dataType` 1 `NIRSCWAMPLITUDE` at 760 and 850 nm)
 - **Participants**: 28 younger adults (`sub-p001` through `sub-p028`, 0 BIDS session levels)
-- **Recordings & duration**: 55 SNIRF recordings (2 runs `run-1` and `run-2` for 27 participants, and `run-1` only for `sub-p027`, `task-metaphor`), 7.5204 hours total
+- **Recordings & duration**: 55 SNIRF recordings (2 runs `run-1` and `run-2` for 27 participants, and `run-1` only for `sub-p027`, `task-metaphor`), 7.39 hours total
 - **Device & sampling rate**: Two daisy-chained NIRx NIRSport2 8x8 systems (EasyCap 10-20 montage), `7.63 Hz` (`7.62939 Hz` rounded `SamplingFrequency` measured from SNIRF time vectors)
 - **Channels per recording**: `104` `NIRSCWAMPLITUDE` channels per recording (`52` source-detector pairs across `16` sources and `23` detector indices `D1`–`D23` x `2` wavelengths 760 and 850 nm)
 - **Derivatives included**: `derivatives/fnirs-montage/` (optode/channel montage tables) and `derivatives/neuralreport/` (4-file NeuralReport QC summary)
