@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Metaphor Task Data from Younger Adults",
-  "description": "Raw continuous-wave fNIRS recordings from 28 healthy younger adults (aged 18-29) performing a sentence-comprehension metaphor task. The task contrasted familiar and novel metaphorical and literal sentences. Data were recorded with two daisy-chained NIRx NIRSport2 systems (760 and 850 nm) and converted to BIDS-NIRS (SNIRF), with montage tables and a quality-control report as derivatives.",
-  "methods_description": "Two daisy-chained NIRx NIRSport2 8x8 systems in an EasyCap 10-20 montage recorded 52 source-detector pairs (including 8 short-separation channels) at 760 and 850 nm, sampled at about 7.63 Hz. Each participant completed two runs of 60 sentence trials: familiar metaphor, familiar literal, novel metaphor, and novel literal. Acquisition timestamps were removed or coarsened for privacy.",
+  "description": "Raw continuous-wave fNIRS recordings from 28 healthy younger adults (aged 18-29) performing a sentence-based metaphor task with familiar and novel metaphorical and literal sentences. Data were acquired with two daisy-chained NIRx NIRSport2 systems (760 and 850 nm) and converted to BIDS-NIRS (SNIRF), with events, montage derivatives and a quality-control report.",
+  "methods_description": "fNIRS was recorded with two daisy-chained NIRx NIRSport2 8x8 systems in an EasyCap 10-20 montage, with 52 source-detector pairs (including 8 short-separation channels) at 760 and 850 nm, sampled at about 7.63 Hz. Each participant completed two runs of 60 sentence trials in four conditions: familiar metaphor, familiar literal, novel metaphor and novel literal.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -21,10 +21,7 @@
       "term": "figurative language"
     },
     {
-      "term": "novel versus familiar metaphors"
-    },
-    {
-      "term": "language comprehension"
+      "term": "novel metaphor"
     },
     {
       "term": "healthy young adults"
@@ -77,5 +74,5 @@
     ".txt",
     ".yml"
   ],
-  "source_hash": "b8a810802a2130e3078c602b7a8b556b52526c955cabbf1de6ca723b83b39910"
+  "source_hash": "2e92665a3a23f811e4fa1cbe3fd670ce725cf66885c63eedffca3f931882c6a1"
 }
