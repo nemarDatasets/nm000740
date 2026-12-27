@@ -1,3 +1,6 @@
+1.0.20	2026-12-27
+  - README: removed the statement on ten partially flat channels, which a measurement of all 5,720 channel series did not confirm, and noted the weak 850 nm series of S8_D19 in sub-p024. No recording changed.
+
 1.0.19	2026-12-26
   - Harmonized sub-p027 run-2 sidecar metadata, added .gitattributes keeping text/HTML/JSON/TSV sidecars in regular Git, added 4-file derivatives/neuralreport/ QC summary, and reconciled README counts.
 	- Mark S2_D17 (both wavelengths) as bad (zero_or_no_signal) in sub-p016 run-1 and run-2; document 10 partially-flat channels and clarify sub-p027 run-2 source note in README.

@@ -64,4 +64,5 @@ The montage tables in `derivatives/fnirs-montage/` and the conversion checks in 
 - In `sub-p024` (both `run-1` and `run-2`), channel `S8_D19` (760 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
 
 - In `sub-p016` (both `run-1` and `run-2`), channel `S2_D17` (760 nm and 850 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
-- Ten additional channels across the dataset contain partially flat segments; all signal arrays are preserved unmodified.
+- No channel is constant for part of a recording: in all 55 recordings (5,720 channel series), the longest unchanged stretch is shorter than 0.4 s. An earlier version of this file mentioned ten partially flat channels; a new measurement did not confirm them.
+- In `sub-p024`, the 850 nm series of `S8_D19` is also very weak in both runs, but it varies and keeps the status `good`. All signal arrays are preserved unmodified.
