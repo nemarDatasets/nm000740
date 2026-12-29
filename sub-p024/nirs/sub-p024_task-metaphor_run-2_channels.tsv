@@ -76,7 +76,7 @@ S7_D8 850	NIRSCWAMPLITUDE	S7	D8	850.0	n/a	good	n/a
 S8_D5 850	NIRSCWAMPLITUDE	S8	D5	850.0	n/a	good	n/a
 S8_D6 850	NIRSCWAMPLITUDE	S8	D6	850.0	n/a	good	n/a
 S8_D8 850	NIRSCWAMPLITUDE	S8	D8	850.0	n/a	good	n/a
-S8_D19 850	NIRSCWAMPLITUDE	S8	D19	850.0	n/a	good	n/a
+S8_D19 850	NIRSCWAMPLITUDE	S8	D19	850.0	n/a	bad	almost no light: below 0.1% of the typical channel intensity in most of the recording, no heartbeat
 S9_D1 850	NIRSCWAMPLITUDE	S9	D1	850.0	n/a	good	n/a
 S9_D9 850	NIRSCWAMPLITUDE	S9	D9	850.0	n/a	good	n/a
 S9_D10 850	NIRSCWAMPLITUDE	S9	D10	850.0	n/a	good	n/a

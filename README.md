@@ -25,14 +25,14 @@ This BIDS-NIRS conversion contains 55 raw fNIRS runs from 28 younger adults perf
 
 ### Converted into BIDS
 - 55 fNIRS runs across all 28 participants (`sub-p001`..`sub-p028`): `run-1` and `run-2` for 27 participants, and `run-1` only for `sub-p027` (`sub-p027` `run-2` was removed because upstream `Run2` duplicated `Run1` signals). Upstream SNIRF files were converted preserving raw continuous-wave sample arrays, probe geometry, stimulus tables, and auxiliary motion series (`aux` accelerometer/gyroscope channels).
-- Acquisition privacy scrubbing: `/nirs/metaDataTags/MeasurementDate` and `MeasurementTime` in all 55 BIDS SNIRF files are set to `"unknown"`, `SubjectID` is set to the pseudonymized participant code (`p001`..`p028`, corresponding to `sub-p001`..`sub-p028`), and no `*_scans.tsv` timestamps are shipped.
+- `MeasurementDate` and `MeasurementTime` are `"unknown"` in all 55 SNIRF files, and `SubjectID` is the participant label (`p001`..`p028`). There are no `*_scans.tsv` files.
 
 ### Omitted upstream files
-- The current tree contains the converted recordings only, without a second copy of the native release. Uncoarsened upstream archive and native files (raw `.zip` bundles, native NIRx `.hdr`/`.wl1`/`.wl2`/`.tri`/`.acc`/`_probeInfo.mat`/config JSON files, duplicate Homer `.nirs` and raw `.snirf` files, PsychoPy behavioral `.csv` logs and `.docx` notes, group analysis R scripts, `Compiled_Demo_Test_Data_YoungAdults.xlsx`, and subject ID crosswalk tables) are omitted to prevent day-level timestamp and indirect-identifier exposure. See the OSF source above for the original material.
+- This copy contains the converted recordings only. Raw archives, native device files, behavioural logs and analysis scripts of the source are not included.
 
 ## Participants
 
-- `participants.tsv` lists the 28 participants (`sub-p001`..`sub-p028`, `participant_id` column). Per-participant demographic and neuropsychological workbook columns are omitted for privacy; aggregate cohort statistics reported in Schwartz & Meier (2026) are N = 28 adults aged 18–29 years (mean age 23.1, SD 3.1 years).
+- `participants.tsv` lists the 28 participants (`sub-p001`..`sub-p028`, `participant_id` column). Demographic and neuropsychological data per participant are not part of this copy; aggregate cohort statistics reported in Schwartz & Meier (2026) are N = 28 adults aged 18–29 years (mean age 23.1, SD 3.1 years).
 
 ## Channels, optodes, and reconciliation with paper prose
 
@@ -55,14 +55,11 @@ This BIDS-NIRS conversion contains 55 raw fNIRS runs from 28 younger adults perf
 
 ## Quality control and provenance
 
-The current tree contains 55 SNIRF recordings and no native NIRx headers or archives. Earlier commits include native files and older recording headers. The current SNIRF files were rebuilt in fresh containers to remove residual acquisition dates and clock times.
-
 The montage tables in `derivatives/fnirs-montage/` and the conversion checks in `code/qc/` cover the 55 SNIRF runs. The report in `derivatives/neuralreport/report.html` covers all 55 recordings across the 28 participants. The original conversion reports in `code/review/` describe that same 55-recording snapshot. Processing and retrieval dates in provenance records refer to the conversion workflow.
 
 ## Channel quality notes
 
-- In `sub-p024` (both `run-1` and `run-2`), channel `S8_D19` (760 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
-
-- In `sub-p016` (both `run-1` and `run-2`), channel `S2_D17` (760 nm and 850 nm) is marked `bad` (`status_description`: `zero_or_no_signal`).
-- No channel is constant for part of a recording: in all 55 recordings (5,720 channel series), the longest unchanged stretch is shorter than 0.4 s. An earlier version of this file mentioned ten partially flat channels; a new measurement did not confirm them.
-- In `sub-p024`, the 850 nm series of `S8_D19` is also very weak in both runs, but it varies and keeps the status `good`. All signal arrays are preserved unmodified.
+- **Marked `bad`:** 97 of 5,720 channel series, in 32 of 55 recordings, with the reason in `status_description`. Six were marked before: `S2_D17` at both wavelengths in both runs of `sub-p016`, and `S8_D19` at 760 nm in both runs of `sub-p024`. The other 91, in 30 recordings, receive too little light: 26 are below 0.1% and 65 below 1% of the recording's typical channel intensity in most of the recording, and neither of two tests finds a heartbeat. 83 of these 91 are short-separation channels (`D16` to `D23`), most often `S8_D19`, `S16_D23` and `S10_D21`.
+- **Weak, but still `good`; check before use:** 12 channel series show a heartbeat in at least one test: `sub-p004 run-2` S6_D18 (760 nm); `sub-p006 run-1` S16_D23 (760 nm); `sub-p009 run-1` S16_D12 (760 nm); `sub-p009 run-2` S16_D12 (760 nm); `sub-p011 run-1` S16_D23 (850 nm); `sub-p011 run-2` S14_D22 (850 nm); `sub-p019 run-2` S8_D19 (850 nm); `sub-p021 run-1` S10_D21 (760 nm); `sub-p023 run-1` S16_D12 (760 nm); `sub-p023 run-2` S16_D12 (760 nm); `sub-p028 run-1` S8_D5 (760 nm); `sub-p028 run-2` S8_D5 (760 nm). In five recordings the heartbeat test does not work, so 20 weak channel series there could not be judged: `sub-p014 run-2` S16_D23 (760 and 850 nm), S2_D17 (760 and 850 nm), S8_D19 (760 and 850 nm); `sub-p016 run-1` S5_D7 (760 nm); `sub-p016 run-2` S5_D7 (760 nm); `sub-p018 run-1` S10_D21 (760 and 850 nm), S2_D17 (760 and 850 nm), S8_D19 (760 and 850 nm); `sub-p018 run-2` S10_D21 (760 and 850 nm), S2_D17 (760 and 850 nm), S8_D19 (760 and 850 nm).
+- Method: the typical intensity is the median over the channels of a recording. The heartbeat was searched between 0.8 and 2 Hz with two tests, a peak in the spectrum and a pulse in step with the bright channels.
+- No channel is constant for part of a recording: the longest unchanged stretch is shorter than 0.4 s. All signal arrays are preserved unmodified.
